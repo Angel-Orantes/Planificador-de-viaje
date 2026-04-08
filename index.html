@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planificador de Viaje</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<section>
+    <h1>PLANIFICADOR DE VIAJE</h1>
+
+    <div>
+        <label>Nombre del viajero:</label>
+        <input type="text" id="inputNombre">
+    </div>
+
+    <div>
+        <label>Destino:</label>
+        <select id="selecDestino">
+            <option value="">Seleccione</option>
+            <option value="playa">Playa</option>
+            <option value="volcan">Volcan</option>
+            <option value="ciudad">Ciudad</option>
+        </select>
+    </div>
+
+    <div>
+        <label>Días de viaje:</label>
+        <input type="number" id="inputDias">
+    </div>
+
+    <div>
+        <label>Fecha de salida:</label>
+        <input type="date" id="inputFecha">
+    </div>
+
+    <br>
+    <button id="btnCalcular">Calcular viaje</button>
+
+    <div id="divResultado"></div>
+</section>
+
+<script src="Java/java.js"></script>
+
+</body>
+</html>
